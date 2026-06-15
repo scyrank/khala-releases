@@ -1,0 +1,13 @@
+# Runtime files should never be published.
+KhalaTray.ini
+KhalaTray.ipc-token
+KhalaTray.log
+KhalaTray.log.*
+KhalaTray.events.jsonl
+KhalaTray.events.jsonl.*
+
+# Local scratch output.
+dist/
+tmp/
+*.tmp
+

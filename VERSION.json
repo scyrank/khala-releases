@@ -1,0 +1,16 @@
+{
+  "product": "Khala",
+  "component": "KhalaTray",
+  "version": "0.1.0",
+  "assemblyVersion": "0.1.0.0",
+  "releaseChannel": "local",
+  "releasedAt": "2026-06-15",
+  "assets": [
+    {
+      "name": "KhalaTray.zip",
+      "path": "releases/v0.1.0/KhalaTray.zip",
+      "sha256": "04B7071424E10BB29B7FF35F1A9BB1BB2025C46B164F201993B842A2363AFE82"
+    }
+  ]
+}
+
